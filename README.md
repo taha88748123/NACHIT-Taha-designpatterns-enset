@@ -32,12 +32,6 @@ mvn compile exec:java
 La classe de demonstration est `ma.enset.expedition.demo.Main`. Elle affiche
 les couts, les transitions, les notifications, un refus d'acces et le journal.
 
-## Rapport
-
-Le rapport LaTeX est dans `rapport/rapport.tex` et le PDF compile dans
-`rapport/rapport.pdf` (9 pages, page de garde comprise). Les diagrammes Mermaid
-sont dans `docs/diagrammes/` et les captures dans `docs/images/`.
-
 ## Tests
 
 ```bash
