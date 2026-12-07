@@ -1,0 +1,12 @@
+target/
+.idea/
+*.iml
+.vscode/
+out/
+*.class
+*.log
+~$*
+rapport/*.aux
+rapport/*.out
+rapport/*.toc
+rapport/*.synctex.gz
