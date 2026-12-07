@@ -10,3 +10,4 @@ rapport/*.aux
 rapport/*.out
 rapport/*.toc
 rapport/*.synctex.gz
+rapport/
