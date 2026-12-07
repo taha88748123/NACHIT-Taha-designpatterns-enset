@@ -1,0 +1,26 @@
+sequenceDiagram
+    autonumber
+    actor Agent
+    participant J as AspectJournalisation
+    participant S as AspectSecurite
+    participant M as ServiceExpeditionImpl
+    participant E as Expedition
+    participant O as ObservateurExpedition
+
+    Agent->>J: expedier(agent, expedition)
+    J->>S: invocation interceptee
+    S->>S: verifier role AGENT
+    alt role AGENT
+        S->>M: expedier(agent, expedition)
+        M->>E: expedier()
+        E->>E: verifier itineraire et etat
+        E->>E: changerEtat(EtatEnTransit)
+        E-->>O: expeditionChangee(Preparation, En transit)
+        M-->>S: retour
+        S-->>J: retour
+        J-->>Agent: SUCCES journalise
+    else role absent ou CLIENT
+        S-->>J: AccesRefuseException
+        J-->>Agent: EXCEPTION journalisee
+        Note over E: aucun changement d'etat
+    end

@@ -1,0 +1,38 @@
+classDiagram
+    direction TB
+
+    class Expedition
+    class Colis
+    class Troncon
+    class Site
+    class TypeSite {
+        <<enumeration>>
+        DEPOT
+        CENTRE_TRI
+        POINT_RELAIS
+    }
+
+    class EtatExpedition {
+        <<interface>>
+    }
+    class EtatPreparation
+    class EtatEnTransit
+    class EtatLivree
+
+    class ObservateurExpedition {
+        <<interface>>
+    }
+    class TableauDeBord
+    class ServiceInformationClient
+
+    Expedition *-- Colis
+    Expedition o-- "1..*" Troncon : itineraire
+    Troncon --> Site : depart / arrivee
+    Site --> TypeSite
+    Expedition --> EtatExpedition : State
+    EtatExpedition <|.. EtatPreparation
+    EtatExpedition <|.. EtatEnTransit
+    EtatExpedition <|.. EtatLivree
+    Expedition o-- "*" ObservateurExpedition : Observer
+    ObservateurExpedition <|.. TableauDeBord
+    ObservateurExpedition <|.. ServiceInformationClient

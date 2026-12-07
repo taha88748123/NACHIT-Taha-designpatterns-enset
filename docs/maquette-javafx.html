@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #eef2f6; color: #17212b; }
+  .window { width: 1200px; height: 820px; background: #f7f9fb; overflow: hidden; }
+  .titlebar { height: 44px; background: #0b3f62; color: white; display: flex; align-items: center; padding: 0 18px; font-size: 15px; }
+  .dots { display: flex; gap: 7px; margin-right: 18px; }
+  .dot { width: 11px; height: 11px; border-radius: 50%; background: #9fb8ca; }
+  .brand { font-weight: 700; letter-spacing: .3px; }
+  .tag { margin-left: auto; background: #d9480f; padding: 4px 10px; border-radius: 12px; font-size: 11px; font-weight: 700; }
+  .layout { display: flex; height: 776px; }
+  .left { width: 690px; padding: 18px 20px; border-right: 1px solid #d7e0e8; }
+  .right { flex: 1; padding: 18px 20px; background: #ffffff; }
+  h1 { font-size: 22px; margin: 0 0 3px 0; color: #0b3f62; }
+  .sub { color: #5e7182; font-size: 12px; margin-bottom: 14px; }
+  .card { background: #fff; border: 1px solid #d7e0e8; border-radius: 8px; padding: 14px; margin-bottom: 12px; }
+  .card h2 { font-size: 13px; margin: 0 0 10px 0; color: #0b3f62; text-transform: uppercase; letter-spacing: .6px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  label { display: block; font-size: 11px; color: #4f6272; margin-bottom: 4px; }
+  .input { height: 32px; border: 1px solid #c3ced8; border-radius: 5px; background: #fbfcfd; padding: 7px 9px; font-size: 12px; }
+  .row { display: flex; gap: 10px; align-items: center; }
+  .radio { display: flex; gap: 16px; margin: 6px 0 2px 0; font-size: 12px; }
+  .radio span { display: flex; align-items: center; gap: 5px; }
+  .check { font-size: 12px; display: flex; gap: 8px; align-items: center; margin: 5px 0; }
+  .btn { border: 0; border-radius: 5px; padding: 9px 13px; font-size: 12px; font-weight: 700; cursor: pointer; }
+  .btn-primary { background: #0b5c8a; color: white; }
+  .btn-light { background: #e6edf3; color: #0b3f62; }
+  table { width: 100%; border-collapse: collapse; font-size: 11px; margin-top: 8px; }
+  th { text-align: left; color: #607385; font-weight: 600; background: #f1f5f8; padding: 7px; }
+  td { border-top: 1px solid #e4ebf0; padding: 7px; }
+  .total { font-size: 38px; color: #0b3f62; font-weight: 800; margin: 2px 0 0 0; }
+  .total small { font-size: 13px; color: #607385; font-weight: 500; }
+  .badge { display: inline-block; padding: 5px 10px; border-radius: 12px; background: #fff3bf; color: #7a5b00; font-size: 11px; font-weight: 700; }
+  .actions { display: flex; gap: 8px; margin-top: 12px; }
+  .disabled { background: #cbd6df; color: #6c7c89; cursor: not-allowed; }
+  .notif { font-size: 11px; border-left: 3px solid #0b5c8a; background: #f2f7fa; padding: 8px 10px; margin-bottom: 7px; color: #33495a; }
+  .note { margin-top: 12px; font-size: 10.5px; color: #607385; line-height: 1.5; }
+  .footer { position: absolute; bottom: 12px; left: 24px; font-size: 10px; color: #8a9baa; }
+</style>
+</head>
+<body>
+<div class="window">
+  <div class="titlebar">
+    <div class="dots"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+    <div class="brand">Expedition de colis &mdash; ENSET Design Patterns</div>
+    <div class="tag">MAQUETTE JAVAFX &mdash; NON EXECUTEE</div>
+  </div>
+  <div class="layout">
+    <div class="left">
+      <h1>Preparer une expedition</h1>
+      <div class="sub">Utilisateur connecte : agent.martin &nbsp;|&nbsp; role AGENT</div>
+
+      <div class="card">
+        <h2>Colis</h2>
+        <div class="grid">
+          <div><label>Reference</label><div class="input">COL-2026-001</div></div>
+          <div><label>Poids (kg)</label><div class="input">2,00</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Nouveau troncon</h2>
+        <div class="grid">
+          <div><label>Site de depart</label><div class="input">DEP-MOH &mdash; Depot Mohammedia</div></div>
+          <div><label>Site d'arrivee</label><div class="input">TRI-CAS &mdash; Centre de tri Casablanca</div></div>
+          <div><label>Distance (km)</label><div class="input">10,00</div></div>
+          <div><label>Tarif</label>
+            <div class="radio"><span><input type="radio" checked> Standard</span><span><input type="radio"> Express</span></div>
+          </div>
+        </div>
+        <div style="margin-top:10px"><label>Options cumulables</label>
+          <div class="check"><input type="checkbox" checked> Suivi renforce (+3 DH)</div>
+          <div class="check"><input type="checkbox"> Manutention speciale (+7 DH)</div>
+        </div>
+        <div style="margin-top:10px"><button class="btn btn-primary">+ Ajouter le troncon</button></div>
+      </div>
+
+      <div class="card">
+        <h2>Itineraire de l'expedition</h2>
+        <table>
+          <tr><th>#</th><th>Depart</th><th>Arrivee</th><th>Distance</th><th>Options</th></tr>
+          <tr><td>1</td><td>DEP-MOH</td><td>TRI-CAS</td><td>10 km</td><td>Suivi renforce</td></tr>
+          <tr><td>2</td><td>TRI-CAS</td><td>REL-RAB</td><td>25 km</td><td>Manutention speciale</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="card">
+        <h2>Cout estime</h2>
+        <div class="total">35,80 <small>DH</small></div>
+        <div style="font-size:11px;color:#607385">Somme des troncons et des options</div>
+      </div>
+
+      <div class="card">
+        <h2>Etat de l'expedition</h2>
+        <div><span class="badge">En transit</span></div>
+        <div class="actions">
+          <button class="btn btn-primary disabled">Expedier</button>
+          <button class="btn btn-light">Confirmer la livraison</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Notifications</h2>
+        <div class="notif">Tableau de bord : COL-2026-001 Preparation &rarr; En transit</div>
+        <div class="notif">Information client : votre colis est maintenant En transit</div>
+        <div class="notif" style="border-color:#d9480f;background:#fff4ef">Acces refuse : role AGENT requis</div>
+      </div>
+
+      <div class="note">
+        Proposition d'ecran JavaFX : formulaire colis, choix des sites et du tarif,
+        options cumulables, itineraire, cout estime, boutons sensibles et notifications.
+        Le prototype n'a pas ete execute ; les actions appelleraient le service applicatif
+        et les aspects de securite deja implementes.
+      </div>
+      <div class="footer">Maquette realisee pour le rapport &mdash; aucune capture d'application reelle n'est revendiquee.</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

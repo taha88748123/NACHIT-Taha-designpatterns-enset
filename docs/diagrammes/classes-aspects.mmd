@@ -1,0 +1,41 @@
+classDiagram
+    direction LR
+
+    class ServiceExpedition {
+        <<interface>>
+        +expedier(user, expedition)
+        +confirmerLivraison(user, expedition)
+        +estimerCout(expedition)
+    }
+    class ServiceExpeditionImpl
+    class ApplicationExpedition {
+        +creerService(journal) ServiceExpedition
+    }
+    class AspectJournalisation {
+        -Journal journal
+    }
+    class AspectSecurite
+    class Journal {
+        <<interface>>
+        +enregistrer(message)
+    }
+    class JournalEnMemoire
+    class Utilisateur {
+        +estAgent() boolean
+    }
+    class Role {
+        <<enumeration>>
+        AGENT
+        CLIENT
+    }
+    class AccesRefuseException
+
+    ServiceExpedition <|.. ServiceExpeditionImpl
+    ApplicationExpedition ..> ServiceExpedition : cree
+    ApplicationExpedition ..> AspectJournalisation : chaine
+    ApplicationExpedition ..> AspectSecurite : chaine
+    AspectJournalisation --> Journal
+    Journal <|.. JournalEnMemoire
+    AspectSecurite ..> Utilisateur : verifie
+    Utilisateur --> Role
+    AspectSecurite ..> AccesRefuseException : leve

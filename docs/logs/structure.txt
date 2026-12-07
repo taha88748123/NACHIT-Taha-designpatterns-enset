@@ -1,0 +1,22 @@
+Examen-Design-Patterns/
+├── pom.xml
+├── README.md
+├── src/main/java/ma/enset/expedition/
+│   ├── domaine/
+│   │   ├── Colis.java, Site.java, TypeSite.java
+│   │   ├── Troncon.java, Expedition.java
+│   │   ├── politique/     (5 fichiers : Strategy + Adapter)
+│   │   ├── tarif/         (6 fichiers : Decorator + options)
+│   │   ├── etat/          (4 fichiers : State)
+│   │   └── observation/   (3 fichiers : Observer)
+│   ├── application/       (6 fichiers : service + utilisateur)
+│   ├── aspect/            (4 fichiers : journal + securite)
+│   └── demo/              (1 fichier : Main.java)
+├── src/test/java/ma/enset/expedition/  (7 fichiers, 37 tests)
+├── docs/
+│   ├── diagrammes/        classes.mmd, classes-domaine.mmd, ...
+│   ├── images/            captures et diagrammes rendus
+│   ├── logs/              mvn-test-final.txt, demo-final.txt
+│   └── maquette-javafx.html
+├── rapport/               rapport.tex, rapport.pdf
+└── assets/                logo-enset.png

@@ -1,0 +1,212 @@
+﻿This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(rapport.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/base\size10.clo))
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/fr\babel-
+french.tex)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/babel-french\french.ld
+f
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/babel-french\french3.l
+df
+
+Package babel Warning: No hyphenation patterns were preloaded for
+(babel)                the language 'French' into the format.
+(babel)                Please, configure your TeX system to add them and
+(babel)                rebuild the format. Now I will use the patterns
+(babel)                preloaded for \language=nohyphenation instead on input l
+ine 87.
+
+)))
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/carlisle\scalefnt.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cf
+g)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def)
+)) (C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx))
+ (C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/lastpage\lastpage.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/lastpage\lastpage2e.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/lastpage\lastpagemodern.
+sty) 
+)) (C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty))
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg))
+==> First Aid for listings.sty no longer applied!
+    Expected:
+        2024/09/23 1.10c (Carsten Heinz)
+    but found:
+        2025/11/14 1.11b (Carsten Heinz)
+    so I'm assuming it got fixed.
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty)
+
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinek
+eys.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.st
+y (C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.
+sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.st
+y))) (C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+) (C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitl
+estring.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty)
+)) (C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.st
+y) (C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.
+sty)))
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfile
+check.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniqueco
+unter.sty)))
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdft
+ex.def) (rapport.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mki
+i
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-ba
+se.sty
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cf
+g)) (rapport.out) (rapport.out)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd)
+(C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd) [1{C:/Use
+rs/taha/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/taha/AppData
+/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc} <../assets/logo-enset.png>
+] (C:\Users\taha\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd)
+Underfull \hbox (badness 2990) in paragraph at lines 190--190
+[]|\T1/lmr/m/n/9 RÚutiliser l'ancien calculateur en grammes/centimes comme une
+
+Overfull \hbox (29.41284pt too wide) in paragraph at lines 190--190
+\T1/lmtt/m/n/9 AdaptateurAncienCalculateur|  
+
+Overfull \hbox (3.6324pt too wide) in paragraph at lines 190--190
+[]|\T1/lmtt/m/n/9 ObservateurExpedition\T1/lmr/m/n/9 , 
+
+Overfull \hbox (15.23787pt too wide) in paragraph at lines 190--190
+\T1/lmtt/m/n/9 ServiceInformationClient|  
+
+Underfull \hbox (badness 10000) in paragraph at lines 190--190
+[]|\T1/lmr/bx/n/9 Proxy
+
+LaTeX Font Warning: Font shape `T1/lmr/bx/sc' undefined
+(Font)              using `T1/lmr/bx/n' instead on input line 191.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 207--207
+[]\T1/lmr/bx/sc/9 Figure 1 ^^U |\T1/lmr/m/n/9 Vue principale : expedition, itin
+eraire, etats et observateurs (source Mermaid :
+[2{C:/Users/taha/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc
+}]
+Underfull \hbox (badness 4543) in paragraph at lines 219--227
+\T1/lmr/m/n/10 (Decorator) ; \T1/lmtt/m/n/10 Expedition \T1/lmr/m/n/10 dÚlÞgue 
+son comportement Ó un \T1/lmtt/m/n/10 EtatExpedition \T1/lmr/m/n/10 (State) et 
+notifie des
+[3 <../docs/images/classes-domaine.png (PNG copy)> <../docs/images/classes-tari
+f.png (PNG copy)>]
+Underfull \hbox (badness 1418) in paragraph at lines 241--247
+[]\T1/lmtt/m/n/10 ServiceExpedition \T1/lmr/m/n/10 est le point d'entrÚe applic
+atif. La fabrique \T1/lmtt/m/n/10 ApplicationExpedition \T1/lmr/m/n/10 encha¯ne
+ les
+
+Underfull \hbox (badness 1087) in paragraph at lines 263--265
+[]\T1/lmr/m/n/9 les observateurs peuvent s'abonner et se dÚsabonner ; la
+
+Underfull \hbox (badness 5008) in paragraph at lines 297--301
+[]\T1/lmr/m/n/10 L'ancien calculateur expose \T1/lmtt/m/n/10 int prixCentimes(i
+nt poidsGrammes, double distanceKm)\T1/lmr/m/n/10 . L'adaptateur
+[4{C:/Users/taha/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}{C:
+/Users/taha/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc} <..
+/docs/images/structure.png (PNG copy)>] [5] [6 <../docs/images/sequence.png (PN
+G copy)>] [7 <../docs/images/tests.png (PNG copy)>] [8 <../docs/images/demo.png
+ (PNG copy)>] [9 <../docs/images/maquette-javafx.png (PNG copy)>]
+
+enddocument/afterlastpage (AED): lastpage setting LastPage.
+(rapport.aux)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+(see the transcript file for additional information)<C:/Users/taha/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/taha/AppData/Local
+/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/taha/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/lm/lmbx7.pfb><C:/Users/taha/AppData/Local/Pr
+ograms/MiKTeX/fonts/type1/public/lm/lmbx9.pfb><C:/Users/taha/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/taha/AppData/Local/Progr
+ams/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/taha/AppData/Local/Program
+s/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Users/taha/AppData/Local/Programs/M
+iKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Users/taha/AppData/Local/Programs/MiKT
+eX/fonts/type1/public/lm/lmri10.pfb><C:/Users/taha/AppData/Local/Programs/MiKTe
+X/fonts/type1/public/lm/lmri12.pfb><C:/Users/taha/AppData/Local/Programs/MiKTeX
+/fonts/type1/public/lm/lmsy10.pfb><C:/Users/taha/AppData/Local/Programs/MiKTeX/
+fonts/type1/public/lm/lmsy9.pfb><C:/Users/taha/AppData/Local/Programs/MiKTeX/fo
+nts/type1/public/lm/lmtk10.pfb><C:/Users/taha/AppData/Local/Programs/MiKTeX/fon
+ts/type1/public/lm/lmtt10.pfb><C:/Users/taha/AppData/Local/Programs/MiKTeX/font
+s/type1/public/lm/lmtt8.pfb><C:/Users/taha/AppData/Local/Programs/MiKTeX/fonts/
+type1/public/lm/lmtt9.pfb>
+Output written on rapport.pdf (9 pages, 1389806 bytes).
+Transcript written on rapport.log.
+pdflatex : pdflatex: major issue: So far, you have not checked for MiKTeX updates.
+Au caractère Ligne:1 : 188
++ ...  'rapport'; pdflatex -interaction=nonstopmode -halt-on-error rapport. ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (pdflatex: major...MiKTeX updates.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

@@ -1,0 +1,40 @@
+﻿
+=== 1. Tarification des troncons ===
+Troncon 1 Standard, 10 km, 2 kg : 8.80 DH
+Troncon 1 avec suivi renforce : 11.80 DH
+Troncon 2 Express, 25 km, 2 kg : 17.00 DH
+Troncon 2 avec manutention speciale : 24.00 DH
+Ancien calculateur adapte (2 kg, 10 km) : 8.80 DH
+
+=== 2. Cout total de l'expedition ===
+Options du troncon 1 : [SUIVI_RENFORCE]
+Options du troncon 2 : [MANUTENTION_SPECIALE]
+Cout total : 35.80 DH
+
+=== 3. Cycle de vie et notifications ===
+Etat initial : Preparation
+  [REFUS] client.dupont tente d'expedier -> AccesRefuseException : Acces refuse : le role AGENT est requis pour expedier.
+Etat apres refus : Preparation
+Notifications recues : 0
+Etat apres expedier(agent) : En transit
+  Tableau de bord : [Tableau de bord : COL-2026-001 Preparation -> En transit]
+  Information client : [Information client : votre colis COL-2026-001 est maintenant En transit]
+  [REFUS] client.dupont tente de confirmer la livraison -> AccesRefuseException : Acces refuse : le role AGENT est requis pour confirmerLivraison.
+Etat apres refus : En transit
+Etat apres confirmerLivraison(agent) : Livree
+  Tableau de bord : [Tableau de bord : COL-2026-001 Preparation -> En transit, Tableau de bord : COL-2026-001 En transit -> Livree]
+  Information client : [Information client : votre colis COL-2026-001 est maintenant En transit, Information client : votre colis COL-2026-001 est maintenant Livree]
+  [REFUS] modification de l'itineraire d'une expedition livree -> TransitionInterditeException : Une expedition livree ne peut plus etre modifiee.
+Etat final : Livree
+
+=== 4. Journal des appels (extrait) ===
+  ajouterTroncon -> SUCCES
+  ajouterTroncon -> SUCCES
+  estimerCout -> SUCCES
+  expedier -> EXCEPTION (AccesRefuseException: Acces refuse : le role AGENT est requis pour expedier.)
+  expedier -> SUCCES
+  confirmerLivraison -> EXCEPTION (AccesRefuseException: Acces refuse : le role AGENT est requis pour confirmerLivraison.)
+  confirmerLivraison -> SUCCES
+  modifierItineraire -> EXCEPTION (TransitionInterditeException: Une expedition livree ne peut plus etre modifiee.)
+
+Nombre total d'entrees journalisees : 23

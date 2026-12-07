@@ -1,0 +1,20 @@
+stateDiagram-v2
+    direction TB
+    state "Preparation" as Preparation
+    state "En transit" as EnTransit
+    state "Livree" as Livree
+
+    [*] --> Preparation
+    Preparation --> EnTransit : expedier() si itineraire valide
+    EnTransit --> Livree : confirmerLivraison()
+
+    note right of Preparation
+        modifierItineraire() autorise.
+        expedier() invalide et confirmerLivraison() refuses.
+    end note
+    note right of EnTransit
+        modifierItineraire() et expedier() refuses.
+    end note
+    note right of Livree
+        Toute operation refusee : etat terminal.
+    end note

@@ -1,0 +1,43 @@
+classDiagram
+    direction LR
+
+    class Troncon
+    class PolitiqueTarifaire {
+        <<interface>>
+        +calculer(poids, distance)
+    }
+    class TarifStandard
+    class TarifExpress
+    class AdaptateurAncienCalculateur
+    class AncienCalculateur {
+        +prixCentimes(grammes, km)
+    }
+
+    class ComposantTarifable {
+        <<interface>>
+        +cout()
+    }
+    class TarifDeBase
+    class OptionTarifaire {
+        <<abstract>>
+        +cout()
+    }
+    class SuiviRenforce
+    class ManutentionSpeciale
+    class OptionTroncon {
+        <<enumeration>>
+        SUIVI_RENFORCE
+        MANUTENTION_SPECIALE
+    }
+
+    Troncon --> PolitiqueTarifaire : Strategy
+    PolitiqueTarifaire <|.. TarifStandard
+    PolitiqueTarifaire <|.. TarifExpress
+    PolitiqueTarifaire <|.. AdaptateurAncienCalculateur
+    AdaptateurAncienCalculateur --> AncienCalculateur : Adapter
+    Troncon ..> ComposantTarifable : Decorator
+    ComposantTarifable <|.. TarifDeBase
+    ComposantTarifable <|.. OptionTarifaire
+    OptionTarifaire <|-- SuiviRenforce
+    OptionTarifaire <|-- ManutentionSpeciale
+    Troncon ..> OptionTroncon

@@ -1,0 +1,120 @@
+classDiagram
+    direction LR
+
+    class Colis {
+        -String reference
+        -BigDecimal poidsKg
+        +getReference() String
+        +getPoidsKg() BigDecimal
+    }
+    class Site {
+        -String code
+        -String nom
+        -TypeSite type
+    }
+    class TypeSite {
+        <<enumeration>>
+        DEPOT
+        CENTRE_TRI
+        POINT_RELAIS
+    }
+    class Troncon {
+        -Site depart
+        -Site arrivee
+        -BigDecimal distanceKm
+        -PolitiqueTarifaire politique
+        -Set~OptionTroncon~ options
+        +cout(poidsKg) BigDecimal
+        +changerPolitique(p PolitiqueTarifaire)
+        +ajouterOption(o OptionTroncon)
+        +retirerOption(o OptionTroncon)
+    }
+    class Expedition {
+        -Colis colis
+        -List~Troncon~ itineraire
+        -EtatExpedition etat
+        +modifierItineraire(liste)
+        +expedier()
+        +confirmerLivraison()
+        +estimerCout() BigDecimal
+        +abonner(o ObservateurExpedition)
+        +desabonner(o ObservateurExpedition)
+    }
+
+    class PolitiqueTarifaire {
+        <<interface>>
+        +calculer(poidsKg, distanceKm) BigDecimal
+    }
+    class TarifStandard
+    class TarifExpress
+    class AncienCalculateur {
+        +prixCentimes(int poidsGrammes, double distanceKm) int
+    }
+    class AdaptateurAncienCalculateur {
+        +calculer(poidsKg, distanceKm) BigDecimal
+    }
+
+    class ComposantTarifable {
+        <<interface>>
+        +cout() BigDecimal
+    }
+    class TarifDeBase {
+        +cout() BigDecimal
+    }
+    class OptionTarifaire {
+        <<abstract>>
+        #ComposantTarifable composant
+        +cout() BigDecimal
+    }
+    class SuiviRenforce {
+        +cout() BigDecimal
+    }
+    class ManutentionSpeciale {
+        +cout() BigDecimal
+    }
+    class OptionTroncon {
+        <<enumeration>>
+        SUIVI_RENFORCE
+        MANUTENTION_SPECIALE
+    }
+
+    class EtatExpedition {
+        <<interface>>
+        +modifierItineraire(exp)
+        +expedier(exp)
+        +confirmerLivraison(exp)
+    }
+    class EtatPreparation
+    class EtatEnTransit
+    class EtatLivree
+
+    class ObservateurExpedition {
+        <<interface>>
+        +expeditionChangee(exp, ancien, nouveau)
+    }
+    class TableauDeBord
+    class ServiceInformationClient
+
+    Expedition *-- Colis
+    Expedition o-- "1..*" Troncon : itineraire
+    Troncon --> Site : depart
+    Troncon --> Site : arrivee
+    Site --> TypeSite
+    Troncon --> PolitiqueTarifaire : Strategy
+    PolitiqueTarifaire <|.. TarifStandard
+    PolitiqueTarifaire <|.. TarifExpress
+    PolitiqueTarifaire <|.. AdaptateurAncienCalculateur
+    AdaptateurAncienCalculateur --> AncienCalculateur : Adapter
+    Troncon ..> ComposantTarifable : Decorator
+    ComposantTarifable <|.. TarifDeBase
+    ComposantTarifable <|.. OptionTarifaire
+    OptionTarifaire <|-- SuiviRenforce
+    OptionTarifaire <|-- ManutentionSpeciale
+    Troncon ..> OptionTroncon
+    Expedition --> EtatExpedition : State
+    EtatExpedition <|.. EtatPreparation
+    EtatExpedition <|.. EtatEnTransit
+    EtatExpedition <|.. EtatLivree
+    Expedition o-- "*" ObservateurExpedition : Observer
+    ObservateurExpedition <|.. TableauDeBord
+    ObservateurExpedition <|.. ServiceInformationClient
